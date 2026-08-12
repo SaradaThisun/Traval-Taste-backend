@@ -1,4 +1,4 @@
-const Trip = require("../models/Trip");
+const Trip = require("../models/trip");
 
 // Save Trip
 const saveTrip = async (req, res) => {
